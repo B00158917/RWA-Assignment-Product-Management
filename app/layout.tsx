@@ -50,6 +50,11 @@ export default function RootLayout({
             Profile
           </Link>
 
+          <Link href="/newpage">
+            <span>○</span>
+            NewPage
+          </Link>
+
             <SignInButton />
               <SignUpButton></SignUpButton>
       
